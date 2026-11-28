@@ -1,0 +1,19 @@
+C:\Users\Admin\Desktop\project vb\project vb\bin\Debug\net10.0-windows\project vb.exe
+C:\Users\Admin\Desktop\project vb\project vb\bin\Debug\net10.0-windows\project vb.deps.json
+C:\Users\Admin\Desktop\project vb\project vb\bin\Debug\net10.0-windows\project vb.runtimeconfig.json
+C:\Users\Admin\Desktop\project vb\project vb\bin\Debug\net10.0-windows\project vb.dll
+C:\Users\Admin\Desktop\project vb\project vb\bin\Debug\net10.0-windows\project vb.pdb
+C:\Users\Admin\Desktop\project vb\project vb\obj\Debug\net10.0-windows\project_vb.Form1.resources
+C:\Users\Admin\Desktop\project vb\project vb\obj\Debug\net10.0-windows\project_vb.Resources.resources
+C:\Users\Admin\Desktop\project vb\project vb\obj\Debug\net10.0-windows\project vb.vbproj.GenerateResource.cache
+C:\Users\Admin\Desktop\project vb\project vb\obj\Debug\net10.0-windows\project vb.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Admin\Desktop\project vb\project vb\obj\Debug\net10.0-windows\project vb.AssemblyInfoInputs.cache
+C:\Users\Admin\Desktop\project vb\project vb\obj\Debug\net10.0-windows\project vb.AssemblyInfo.vb
+C:\Users\Admin\Desktop\project vb\project vb\obj\Debug\net10.0-windows\project vb.vbproj.CoreCompileInputs.cache
+C:\Users\Admin\Desktop\project vb\project vb\obj\Debug\net10.0-windows\project vb.dll
+C:\Users\Admin\Desktop\project vb\project vb\obj\Debug\net10.0-windows\refint\project vb.dll
+C:\Users\Admin\Desktop\project vb\project vb\obj\Debug\net10.0-windows\project vb.pdb
+C:\Users\Admin\Desktop\project vb\project vb\obj\Debug\net10.0-windows\project vb.genruntimeconfig.cache
+C:\Users\Admin\Desktop\project vb\project vb\obj\Debug\net10.0-windows\ref\project vb.dll
+C:\Users\Admin\Desktop\project vb\project vb\obj\Debug\net10.0-windows\project vb.vbproj.Up2Date
+C:\Users\Admin\Desktop\project vb\project vb\obj\Debug\net10.0-windows\project_vb.Form2.resources
